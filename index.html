@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>My Daily Tasks</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header class="app-header">
+    <h1>My Daily Tasks</h1>
+    <p>Organize and track your daily goals</p>
+  </header>
+
+  <main class="container">
+    <!-- Add Task Form -->
+    <section class="task-form-section">
+      <form class="task-form" action="#" method="post">
+        <div class="form-group">
+          <label for="task-title">Task Title</label>
+          <input type="text" id="task-title" placeholder="Enter a new task..." required />
+        </div>
+
+        <div class="form-group">
+          <label for="due-date">Due Date</label>
+          <input type="date" id="due-date" required />
+        </div>
+
+        <div class="form-group">
+          <label for="priority">Priority</label>
+          <select id="priority">
+            <option value="low">Low</option>
+            <option value="medium" selected>Medium</option>
+            <option value="high">High</option>
+          </select>
+        </div>
+
+        <button type="submit" class="btn-add">Add Task</button>
+      </form>
+    </section>
+
+    <!-- Filter Buttons -->
+    <section class="filter-section">
+      <button type="button" class="filter-btn active">All</button>
+      <button type="button" class="filter-btn">Active</button>
+      <button type="button" class="filter-btn">Completed</button>
+    </section>
+
+    <!-- Task List (5 Sample Tasks) -->
+    <section class="task-list-section">
+      <ul class="task-list">
+        <li class="task-item completed">
+          <div class="task-left">
+            <input type="checkbox" checked />
+            <span class="task-title">Complete HTML structure for Todo App</span>
+          </div>
+          <div class="task-right">
+            <span class="priority-badge high">High</span>
+            <span class="due-date">2026-12-30</span>
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item">
+          <div class="task-left">
+            <input type="checkbox" />
+            <span class="task-title">Apply CSS styling and priority colors</span>
+          </div>
+          <div class="task-right">
+            <span class="priority-badge medium">Medium</span>
+            <span class="due-date">2026-12-31</span>
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item">
+          <div class="task-left">
+            <input type="checkbox" />
+            <span class="task-title">Make layout responsive with media queries</span>
+          </div>
+          <div class="task-right">
+            <span class="priority-badge high">High</span>
+            <span class="due-date">2027-01-01</span>
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item completed">
+          <div class="task-left">
+            <input type="checkbox" checked />
+            <span class="task-title">Initialize Git repository and check status</span>
+          </div>
+          <div class="task-right">
+            <span class="priority-badge low">Low</span>
+            <span class="due-date">2026-12-30</span>
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+
+        <li class="task-item">
+          <div class="task-left">
+            <input type="checkbox" />
+            <span class="task-title">Push project to GitHub and submit on LMS</span>
+          </div>
+          <div class="task-right">
+            <span class="priority-badge medium">Medium</span>
+            <span class="due-date">2027-01-02</span>
+            <button type="button" class="btn-edit">Edit</button>
+            <button type="button" class="btn-delete">Delete</button>
+          </div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="app-footer">
+    <p>&copy; 2026 My Daily Tasks | DigiSkills MERN Exercise 1</p>
+  </footer>
+</body>
+</html>
